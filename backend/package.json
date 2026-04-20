@@ -1,0 +1,37 @@
+{
+  "name": "Portfolio Admin",
+  "version": "1.0.0",
+  "description": "Portfolio Admin",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "nodemon --exec tsx src/server.ts",
+    "create-admin": "tsx src/scripts/createAdmin.ts"
+  },
+  "keywords": [
+    "portfolio",
+    "admin"
+  ],
+  "author": "Portfolio Admin",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.2.4"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "^22.0.5",
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.3.5",
+    "nodemon": "^3.1.9",
+    "prettier": "^3.5.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
