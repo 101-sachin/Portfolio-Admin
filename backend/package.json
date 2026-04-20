@@ -1,11 +1,14 @@
 {
-  "name": "Portfolio Admin",
+  "name": "portfolio-admin",
   "version": "1.0.0",
   "description": "Portfolio Admin",
   "main": "src/server.ts",
   "scripts": {
     "dev": "nodemon --exec tsx src/server.ts",
-    "create-admin": "tsx src/scripts/createAdmin.ts"
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "create-admin": "tsx src/scripts/createAdmin.ts",
+    "cleanup-indexes": "tsx src/scripts/cleanupIndexes.ts"
   },
   "keywords": [
     "portfolio",
